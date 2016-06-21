@@ -7,8 +7,8 @@ This space will be filled with all information about the **NLB HA Clustered Node
 ***
 
 >HTTP/2
-*HTTP/2: the Future of the Internet | Akamai
-*HTTP/2 Github repository
+>*HTTP/2: the Future of the Internet | Akamai
+>*HTTP/2 Github repository
 *Hypertext Transfer Protocol Version 2 (HTTP/2) draft-ietf-httpbis-http2-latest
 *HTTP/2 is here, let's optimize! - Velocity 2015 - Google Slides
 *Can I use... HTTP/2
